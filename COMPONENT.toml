@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-mkfifo"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "mkfifo(1)-compatible filesystem operation"
+upstream = []
+
+[contract]
+provides = ["mkfifo"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "mkfifo integration tests green"
+next_milestone = "Maintained"
