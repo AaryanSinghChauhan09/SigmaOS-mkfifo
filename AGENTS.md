@@ -23,4 +23,11 @@ cargo fmt --check
 
 ## Component notes
 
-- mkfifo(1)-compatible filesystem operation
+- mkfifo(1)-compatible FIFO creation
+- Faithful port of GNU coreutils mkfifo.c + lib/modechange.c
+  (mode_compile/mode_adjust: octal + [ugoa][+-=][rwxXstugo] symbolic
+  modes), getopt_long "m:Z" emulation, --context optional arg with
+  SELinux/SMACK probing, -m via mode_adjust + post-create lchmod
+  (fchmodat AT_SYMLINK_NOFOLLOW with plain-chmod fallback).
+- Differential contract: stdout/stderr/exit + resulting fifo modes
+  byte-identical to GNU mkfifo 9.4.
