@@ -31,3 +31,7 @@ cargo fmt --check
   (fchmodat AT_SYMLINK_NOFOLLOW with plain-chmod fallback).
 - Differential contract: stdout/stderr/exit + resulting fifo modes
   byte-identical to GNU mkfifo 9.4.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mkfifo-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
