@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mkfifo-maintenance
-description: Maintain SigmaOS-mkfifo (system): mkfifo(1)-compatible filesystem operation
+description: "Maintain SigmaOS-mkfifo (system): mkfifo(1)-compatible filesystem operation"
 ---
 
 # SigmaOS-mkfifo Maintenance & Parity Skill
