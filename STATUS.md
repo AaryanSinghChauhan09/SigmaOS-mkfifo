@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  mkfifo
+- Provides:  `mkfifo`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
