@@ -1,6 +1,7 @@
 ## SigmaOS-mkfifo
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mkfifo — Development Plan
 - [mkfifo_Wiki](mkfifo_Wiki.md) — SigmaOS-mkfifo Component Wiki
 
 ## Fleet
